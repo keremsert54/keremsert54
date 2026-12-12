@@ -1,90 +1,88 @@
 <h1 align="center">Kerem Sert</h1>
 
 <p align="center">
-  <b>Bilişim Sistemleri Mühendisliği Öğrencisi · Backend Geliştirme ve Uygulamalı Yapay Zekâ</b><br>
-  Piri Reis Üniversitesi · İstanbul, Türkiye
+  <b>Information Systems Engineering Student · Backend Development & Applied AI</b><br>
+  Piri Reis University · Istanbul, Türkiye
 </p>
 
 <p align="center">
-  <a href="https://keremsert.com.tr"><img src="https://img.shields.io/badge/Portfolyo-keremsert.com.tr-181717?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolyo"></a>
+  <a href="https://keremsert.com.tr"><img src="https://img.shields.io/badge/Portfolio-keremsert.com.tr-181717?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio"></a>
   <a href="https://linkedin.com/in/keremsert"><img src="https://img.shields.io/badge/LinkedIn-Kerem%20Sert-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
-  <a href="mailto:keremsert54@gmail.com"><img src="https://img.shields.io/badge/E--posta-%C4%B0leti%C5%9Fim-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="E-posta"></a>
+  <a href="mailto:keremsert54@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
 </p>
 
 <p align="center">
-  <a href="README.md">🇬🇧 English</a> | 🇹🇷 <b>Türkçe</b>
+  🇬🇧 <b>English</b> | <a href="README.tr.md">🇹🇷 Türkçe</a>
 </p>
 
 ---
 
-## 👋 Hakkımda
+## 👋 About
 
-Piri Reis Üniversitesi Bilişim Sistemleri Mühendisliği bölümünde 3. sınıf öğrencisiyim. Eğitimim tamamen İngilizce ve tam burslu; Ocak 2028'de mezun olmayı planlıyorum.
+I'm a 3rd-year **Information Systems Engineering** student at **Piri Reis University** (100% English-taught program, full scholarship, expected graduation **January 2028**). I focus on **backend engineering and applied AI**: building reliable services, testing them properly, and making ML / LLM systems that are explainable and verifiable.
 
-**Backend mühendisliği** ve **uygulamalı yapay zekâ** üzerine çalışıyorum. Güvenilir servisler yazmayı, bunları düzgün biçimde test etmeyi ve açıklanabilir, doğrulanabilir ML / LLM sistemleri kurmayı önemsiyorum.
+What I care about:
 
-Çalışırken şu üç ilkeyi benimsiyorum:
+- **Reproducible, tested code**: TDD, CI/CD, and measurable coverage
+- **Trustworthy ML**: leakage-free evaluation, explainability (SHAP), honest metrics
+- **Pragmatic AI engineering**: choosing the right tool for the job, including when *not* to use an LLM
 
-- **Test edilmiş, tekrarlanabilir kod:** TDD, CI/CD ve ölçülebilir test kapsamı
-- **Güvenilir makine öğrenmesi:** Veri sızıntısına izin vermeyen değerlendirme, SHAP ile açıklanabilirlik ve şişirilmemiş metrikler
-- **Pragmatik yapay zekâ mühendisliği:** Her probleme LLM çözüm değildir; önemli olan doğru aracı seçmek
-
-🎯 **Yeni fırsatlara açığım:** yazılım mühendisliği stajları · junior backend / yapay zekâ mühendisliği pozisyonları · yapay zekâ, veri bilimi veya yazılım mühendisliği alanında yüksek lisans
+🎯 **Open to:** software engineering internships · junior backend / AI engineering roles · graduate studies (MSc) in AI, data science or software engineering
 
 ---
 
-## 🏗️ Deneyim
+## 🏗️ Experience
 
-### Yazılım Mühendisliği Stajyeri · Tekfen Holding
-*Ağustos 2026 – Eylül 2026 · İstanbul (ofiste)*
+### Software Engineering Intern · Tekfen Holding
+*Aug 2026 – Sep 2026 · Istanbul (on-site)*
 
-Mühendislik çizimleri (P&ID) hakkında doğal dille soru sorulabilen, şirket içi sunucularda çalışan bir yapay zekâ asistanı projesinde görev aldım. Proje, bilgisayarlı görü ile LLM'leri bir araya getiriyordu.
+Worked on an **on-premise AI assistant that answers natural-language questions about engineering drawings (P&IDs)**, combining computer vision with LLMs.
 
-- **LibreChat** arayüzüne bağlı **FastAPI ve Docker** tabanlı backend servisleri geliştirdim
-- Büyük çizimlerde dilimli çıkarım (sliced inference) kullanan bir **RT-DETR** sembol dedektörü eğittim. YOLOv8'in AGPL-3.0 lisansı kapalı kaynaklı kullanıma uygun olmadığı için yaptığım **lisans incelemesi** sonucunda RT-DETR'yi tercih ettim
-- **OpenCV** ile boru topolojisini çıkarıp çizimi bir graf olarak modelledim
-- LLM'in çok adımlı bağlantıları kaçırdığını fark edince bağlantı sorgularını **deterministik graf gezintisine** taşıdım; LLM'i yalnızca sonuçları açıklamak için kullandım
-- KVKK ve GDPR'a uygun LLM kullanımı için **Presidio ile kişisel veri maskeleyen (Türkçe NER dahil) bir LiteLLM proxy** kurdum
+- Built **FastAPI + Docker** backend services connected to a **LibreChat** interface
+- Trained an **RT-DETR** symbol detector with sliced inference for large drawings; selected it over YOLOv8 after a **licensing review** (AGPL-3.0 vs. closed-source use)
+- Extracted pipe topology with **OpenCV** and built a graph representation of the drawing
+- Found that the LLM missed multi-hop connections, so moved connection lookup to **deterministic graph traversal** and used the LLM only to explain results
+- Deployed a **LiteLLM proxy with Presidio PII masking** (including Turkish NER) for KVKK/GDPR-aligned LLM usage
 
-> **Kullandığım teknolojiler:** Python · FastAPI · Docker · RT-DETR · OpenCV · LiteLLM · Ollama · Qwen3-VL · LibreChat · Presidio
+> **Stack:** Python · FastAPI · Docker · RT-DETR · OpenCV · LiteLLM · Ollama · Qwen3-VL · LibreChat · Presidio
 
 ---
 
-## 🚀 Öne Çıkan Projeler
+## 🚀 Featured Projects
 
-| Proje | Kısaca | Öne çıkanlar |
+| Project | What it is | Highlights |
 |---|---|---|
-| 🌍 **[SeismoPy](https://github.com/keremsert54/SeismoPy)** | Türkiye sismik verisi için açık kaynaklı (MIT) ML pipeline'ı | AFAD REST API'sinden veri çekme · veri sızıntısını önleyen **zaman bazlı train/test ayrımı** · Ridge, Random Forest ve Gradient Boosting modelleri · **SHAP** ile açıklanabilirlik · Gutenberg-Richter ve Omori analizi · GitHub Actions ile CI/CD ve **%100 test kapsamı** |
-| 🌐 **[EduConnect](https://educonnect.tr)** | Canlıda çalışan öğrenci iş birliği platformu | React · Node.js · PostgreSQL · **Socket.IO** ile gerçek zamanlı mesajlaşma · **JWT** ile kimlik doğrulama · çalışma grupları ve kaynak paylaşımı |
-| 🧪 **[E-Ticaret Sepet Testleri](https://github.com/keremsert54/eticaret-pytest)** | Backend test otomasyon altyapısı | FastAPI · SQLAlchemy · Pytest · birim ve entegrasyon testleri · **sınır değer analizi** · fixture ile veritabanı izolasyonu · **%91 test kapsamı** |
-| 💻 **[Portfolyo](https://keremsert.com.tr)** | Kişisel web sitem | Next.js 15 · TypeScript · Tailwind · Framer Motion · Türkçe/İngilizce dil desteği · açık/koyu tema · EmailJS ile iletişim formu |
+| 🌍 **[SeismoPy](https://github.com/keremsert54/SeismoPy)** | Open-source ML pipeline for Turkish seismic data (MIT) | AFAD REST API ingestion · strict **time-based splits** (no data leakage) · Ridge / Random Forest / Gradient Boosting · **SHAP** explainability · Gutenberg-Richter & Omori analysis · **100% test coverage** with GitHub Actions CI/CD |
+| 🌐 **[EduConnect](https://educonnect.tr)** | Live student collaboration platform | React · Node.js · PostgreSQL · **Socket.IO** real-time chat · **JWT** auth · study groups & resource sharing · deployed at educonnect.tr |
+| 🧪 **[E-Commerce Cart Tests](https://github.com/keremsert54/eticaret-pytest)** | Backend test automation framework | FastAPI · SQLAlchemy · Pytest · unit + integration tests · **boundary value analysis** · fixture-based DB isolation · **91% coverage** |
+| 💻 **[Portfolio](https://keremsert.com.tr)** | Personal website | Next.js 15 · TypeScript · Tailwind · Framer Motion · EN/TR support · dark/light mode · EmailJS contact form |
 
 <details>
-<summary><b>Diğer projeler</b></summary>
+<summary><b>More projects</b></summary>
 
 <br>
 
-- 💧 **[FitTrack](https://github.com/keremsert54/FitTrack):** Android fitness uygulaması (Java, Firebase Realtime Database ve Auth, çoklu dil desteği)
-- 📱 **[Course Portal](https://github.com/keremsert54/keremsert-courseportal):** Android ders kayıt uygulaması (Kotlin, Firebase Auth, Firestore)
-- ✈️ **[Trip Mate](https://github.com/keremsert54/keremsert-tripmate):** Çok günlük seyahat planlayıcı (React)
-- 💼 **[Django Portfolyo](https://github.com/keremsert54/keremsert-website):** Docker ile paketlenmiş Django sitesi (İleri Web Programlama dersi)
+- 💧 **[FitTrack](https://github.com/keremsert54/FitTrack)**: Android fitness app (Java, Firebase Realtime Database & Auth, multi-language)
+- 📱 **[Course Portal](https://github.com/keremsert54/keremsert-courseportal)**: Android course enrollment app (Kotlin, Firebase Auth, Firestore)
+- ✈️ **[Trip Mate](https://github.com/keremsert54/keremsert-tripmate)**: Multi-day travel itinerary planner (React)
+- 💼 **[Django Portfolio](https://github.com/keremsert54/keremsert-website)**: Dockerized Django site (Advanced Web Programming course)
 
 </details>
 
 ---
 
-## 🛠️ Teknolojiler
+## 🛠️ Tech Stack
 
-**Diller**<br>
-<img src="https://skillicons.dev/icons?i=py,js,ts,java,kotlin,html,css" alt="Diller">
+**Languages**<br>
+<img src="https://skillicons.dev/icons?i=py,js,ts,java,kotlin,html,css" alt="Languages">
 
-**Backend ve Frontend**<br>
-<img src="https://skillicons.dev/icons?i=fastapi,nodejs,django,react,nextjs,tailwind" alt="Backend ve Frontend">
+**Backend & Frontend**<br>
+<img src="https://skillicons.dev/icons?i=fastapi,nodejs,django,react,nextjs,tailwind" alt="Backend and Frontend">
 
-**Veri, DevOps ve Test**<br>
-<img src="https://skillicons.dev/icons?i=postgres,firebase,docker,git,github,githubactions,pytest" alt="Veri, DevOps ve Test">
+**Data, DevOps & Testing**<br>
+<img src="https://skillicons.dev/icons?i=postgres,firebase,docker,git,github,githubactions,pytest" alt="Data, DevOps and Testing">
 
-**Yapay Zekâ ve ML**<br>
+**AI & ML**<br>
 <img src="https://img.shields.io/badge/Scikit--learn-F7931E?style=flat-square&logo=scikit-learn&logoColor=white" alt="scikit-learn">
 <img src="https://img.shields.io/badge/SHAP-8A2BE2?style=flat-square" alt="SHAP">
 <img src="https://img.shields.io/badge/OpenCV-5C3EE8?style=flat-square&logo=opencv&logoColor=white" alt="OpenCV">
@@ -96,37 +94,37 @@ Mühendislik çizimleri (P&ID) hakkında doğal dille soru sorulabilen, şirket 
 
 ---
 
-## 🎓 Eğitim ve Sertifikalar
+## 🎓 Education & Certifications
 
-**Lisans: Bilişim Sistemleri Mühendisliği**, Piri Reis Üniversitesi (2023 – Ocak 2028, tahmini)
-%100 İngilizce program · Tam burslu
+**B.Sc. Information Systems Engineering**, Piri Reis University (2023 – Jan 2028, expected)
+100% English program · Full scholarship
 
 <details>
-<summary><b>Sertifikalar</b></summary>
+<summary><b>Certifications</b></summary>
 
 <br>
 
 - AWS Academy Graduate: Cloud Foundations (AWS, 2026)
 - Introduction to Cybersecurity (Cisco, 2026)
 - English for IT 1 (Cisco, 2026)
-- JavaScript Essentials 1 ve 2 (Cisco, 2025–2026)
+- JavaScript Essentials 1 & 2 (Cisco, 2025–2026)
 - Hands-On React Native Training (Udemy, 2026)
 - Modern Web Development with Next.js (Udemy, 2025)
 - React JS: Practical React JS & Redux Training (Udemy, 2025)
 - Introduction to Programming with Java (Udemy, 2025)
 - Web Development & Server Deployment (Udemy, 2025)
-- Python Programlama Dili (BTK Akademi, 2024)
+- Python Programming Language (BTK Academy, 2024)
 
 </details>
 
 ---
 
-## 📫 İletişim
+## 📫 Let's Connect
 
-Backend mühendisliği, uygulamalı yapay zekâ ve araştırma fırsatları üzerine konuşmaktan keyif alırım.
+I'm always happy to talk about backend engineering, applied AI, and research opportunities.
 
 📧 [keremsert54@gmail.com](mailto:keremsert54@gmail.com) · 💼 [LinkedIn](https://linkedin.com/in/keremsert) · 🌐 [keremsert.com.tr](https://keremsert.com.tr)
 
 <p align="center">
-  <i>Her gün üretiyor, öğreniyor ve gelişiyorum.</i>
+  <i>Building, learning, and improving every day.</i>
 </p>

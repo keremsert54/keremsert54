@@ -17,7 +17,7 @@
 
 ---
 
-## 👋 About
+## About
 
 I'm a 3rd-year **Information Systems Engineering** student at **Piri Reis University** (100% English-taught program, full scholarship, expected graduation **January 2028**). I focus on **backend engineering and applied AI**: building reliable services, testing them properly, and making ML / LLM systems that are explainable and verifiable.
 
@@ -31,7 +31,7 @@ What I care about:
 
 ---
 
-## 🏗️ Experience
+## Experience
 
 ### Software Engineering Intern · Tekfen Holding
 *Aug 2026 – Sep 2026 · Istanbul (on-site)*
@@ -48,7 +48,7 @@ Worked on an **on-premise AI assistant that answers natural-language questions a
 
 ---
 
-## 🚀 Featured Projects
+## Featured Projects
 
 | Project | What it is | Highlights |
 |---|---|---|
@@ -71,7 +71,7 @@ Worked on an **on-premise AI assistant that answers natural-language questions a
 
 ---
 
-## 🛠️ Tech Stack
+## Tech Stack
 
 **Languages**<br>
 <img src="https://skillicons.dev/icons?i=py,js,ts,java,kotlin,html,css" alt="Languages">
@@ -94,7 +94,7 @@ Worked on an **on-premise AI assistant that answers natural-language questions a
 
 ---
 
-## 🎓 Education & Certifications
+## Education & Certifications
 
 **B.Sc. Information Systems Engineering**, Piri Reis University (2023 – Jan 2028, expected)
 100% English program · Full scholarship
@@ -119,7 +119,7 @@ Worked on an **on-premise AI assistant that answers natural-language questions a
 
 ---
 
-## 📫 Let's Connect
+## Let's Connect
 
 I'm always happy to talk about backend engineering, applied AI, and research opportunities.
 

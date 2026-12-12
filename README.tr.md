@@ -17,7 +17,7 @@
 
 ---
 
-## 👋 Hakkımda
+## Hakkımda
 
 Piri Reis Üniversitesi Bilişim Sistemleri Mühendisliği bölümünde 3. sınıf öğrencisiyim. Eğitimim tamamen İngilizce ve tam burslu; Ocak 2028'de mezun olmayı planlıyorum.
 
@@ -33,7 +33,7 @@ Piri Reis Üniversitesi Bilişim Sistemleri Mühendisliği bölümünde 3. sın�
 
 ---
 
-## 🏗️ Deneyim
+## Deneyim
 
 ### Yazılım Mühendisliği Stajyeri · Tekfen Holding
 *Ağustos 2026 – Eylül 2026 · İstanbul (ofiste)*
@@ -50,7 +50,7 @@ Mühendislik çizimleri (P&ID) hakkında doğal dille soru sorulabilen, şirket 
 
 ---
 
-## 🚀 Öne Çıkan Projeler
+## Öne Çıkan Projeler
 
 | Proje | Kısaca | Öne çıkanlar |
 |---|---|---|
@@ -73,7 +73,7 @@ Mühendislik çizimleri (P&ID) hakkında doğal dille soru sorulabilen, şirket 
 
 ---
 
-## 🛠️ Teknolojiler
+## Teknolojiler
 
 **Diller**<br>
 <img src="https://skillicons.dev/icons?i=py,js,ts,java,kotlin,html,css" alt="Diller">
@@ -96,7 +96,7 @@ Mühendislik çizimleri (P&ID) hakkında doğal dille soru sorulabilen, şirket 
 
 ---
 
-## 🎓 Eğitim ve Sertifikalar
+## Eğitim ve Sertifikalar
 
 **Lisans: Bilişim Sistemleri Mühendisliği**, Piri Reis Üniversitesi (2023 – Ocak 2028, tahmini)
 %100 İngilizce program · Tam burslu
@@ -121,7 +121,7 @@ Mühendislik çizimleri (P&ID) hakkında doğal dille soru sorulabilen, şirket 
 
 ---
 
-## 📫 İletişim
+## İletişim
 
 Backend geliştirme, uygulamalı yapay zekâ ve araştırma fırsatları üzerine konuşmaktan keyif alırım.
 
